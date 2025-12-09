@@ -16,14 +16,14 @@ Hello, I am someone who aims to continuously improve in the field of game develo
 - Networking: Netcode for GameObjects
 - Testing & Analytics: A/B Test, Crashlytics, Game Analytics
 - Backend: PlayFab, Firebase
-- Debugging: Profilerder, Optimization, IDE Debugging
+- Debugging: Profiler, Optimization, IDE Debugging
 - Workflow: Git, GitHub, Slack, Trello
 
 
 ## **Experience**
 
 
-- **XCX Games / Game Developer / Product Manager** – May 2025/Currently
+- **XCX Games / Game Developer / Product Manager** – May 2025/Present
 - **Cata Game Studio / Game Developer** – July 2025/October 2025
 
 
