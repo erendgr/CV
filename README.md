@@ -30,7 +30,7 @@ Hello, I am someone who aims to continuously improve in the field of game develo
 ## **Top Repos**
 
 
-- [**Bus Jam**](https://github.com/erendgr/BusJamClone) – A clone project for Zenject and MVC design patterns.
+- [**Bus Jam**](https://github.com/erendgr/BusJam) – A clone project for Zenject and MVC design patterns.
 - [**Space Fighter**](https://github.com/erendgr/SpaceFighter) – A sample project for Zenject and MVC design patterns.
 - [**Base Defense**](https://github.com/erendgr/BaseDefenseClone) – Case study for **Level Up Academy**.
 - [**Colors Runners**](https://github.com/erendgr/ColorsRunnerClone) – Case study for **Level Up Academy**.
